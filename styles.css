@@ -282,3 +282,34 @@ main::before {
   .nav-actions .small { padding-inline: .5rem; font-size: .83rem; }
   .portrait-frame { width: 132px; }
 }
+.email-options { position: relative; }
+.email-options summary { cursor: pointer; list-style: none; }
+.email-options summary::-webkit-details-marker { display: none; }
+.email-panel {
+  position: absolute;
+  z-index: 2;
+  inset-inline-end: 0;
+  bottom: calc(100% + .65rem);
+  width: min(18rem, calc(100vw - 2rem));
+  padding: .9rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 8px 24px #0003;
+}
+.email-panel label { display: block; font-size: .86rem; color: var(--muted); margin-bottom: .3rem; }
+.email-panel input {
+  width: 100%;
+  padding: .35rem .5rem;
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.email-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .55rem; }
+.email-links a { color: var(--mint); text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 670px) {
+  .email-panel { inset-inline: 0 auto; }
+}
